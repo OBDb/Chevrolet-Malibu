@@ -1,0 +1,18 @@
+command_id: 7E0.7E8.223201
+test_cases:
+- expected_values:
+    MALIBU_CURRENT_GEAR_VAR_3: 8
+  response: |-
+    7E804414300C3
+    7E80462320108
+- expected_values:
+    MALIBU_CURRENT_GEAR_VAR_3: 0
+  response: '7E80462320100'
+- expected_values:
+    MALIBU_CURRENT_GEAR_VAR_3: 8
+  response: '7E80462320108'
+- expected_values:
+    MALIBU_CURRENT_GEAR_VAR_3: 2
+  response: |-
+    7E8056212C300A0
+    7E80462320102

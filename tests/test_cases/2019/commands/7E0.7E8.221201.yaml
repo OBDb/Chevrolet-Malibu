@@ -1,0 +1,16 @@
+command_id: 7E0.7E8.221201
+test_cases:
+- expected_values:
+    MALIBU_MIS_HISTORY_1: 2
+  response: |-
+    7E80462120600
+    7E8056212010002
+- expected_values:
+    MALIBU_MIS_HISTORY_1: 0
+  response: '7E8056212010000'
+- expected_values:
+    MALIBU_MIS_HISTORY_1: 1
+  response: '7E8056212010001'
+- expected_values:
+    MALIBU_MIS_HISTORY_1: 2
+  response: '7E8056212010002'

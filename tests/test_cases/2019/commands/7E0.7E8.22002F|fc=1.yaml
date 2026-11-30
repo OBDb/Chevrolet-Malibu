@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.22002F|fc=1
+test_cases:
+- expected_values:
+    MALIBU_FLI: 0
+  response: 7E80462002F00
+- expected_values:
+    MALIBU_FLI: 7.84314
+  response: 7E80462002F14
+- expected_values:
+    MALIBU_FLI: 12.15686
+  response: 7E80462002F1F
+- expected_values:
+    MALIBU_FLI: 18.03922
+  response: 7E80462002F2E
+- expected_values:
+    MALIBU_FLI: 18.82353
+  response: 7E80462002F30
+- expected_values:
+    MALIBU_FLI: 21.17647
+  response: 7E80462002F36
+- expected_values:
+    MALIBU_FLI: 21.56863
+  response: 7E80462002F37
+- expected_values:
+    MALIBU_FLI: 23.13725
+  response: 7E80462002F3B
+- expected_values:
+    MALIBU_FLI: 24.31373
+  response: 7E80462002F3E

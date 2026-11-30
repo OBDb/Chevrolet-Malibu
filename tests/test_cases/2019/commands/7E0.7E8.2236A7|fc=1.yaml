@@ -1,0 +1,19 @@
+command_id: 7E0.7E8.2236A7|fc=1
+test_cases:
+- expected_values:
+    MALIBU_AIRFILT_LIFE: 90
+  response: |-
+    7E80462002F03
+    7E8056236A75A10
+- expected_values:
+    MALIBU_AIRFILT_LIFE: 80
+  response: 7E8056236A75010
+- expected_values:
+    MALIBU_AIRFILT_LIFE: 85
+  response: 7E8056236A75510
+- expected_values:
+    MALIBU_AIRFILT_LIFE: 90
+  response: 7E8056236A75A10
+- expected_values:
+    MALIBU_AIRFILT_LIFE: 100
+  response: 7E8056236A76410

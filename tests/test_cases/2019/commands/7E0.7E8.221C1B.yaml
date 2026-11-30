@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221C1B
+test_cases:
+- expected_values:
+    MALIBU_EOP_CALC: 0
+  response: 7E804621C1B00
+- expected_values:
+    MALIBU_EOP_CALC: 208
+  response: 7E804621C1B34
+- expected_values:
+    MALIBU_EOP_CALC: 248
+  response: 7E804621C1B3E

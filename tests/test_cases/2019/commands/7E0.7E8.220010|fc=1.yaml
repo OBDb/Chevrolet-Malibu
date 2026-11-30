@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220010|fc=1
+test_cases:
+- expected_values:
+    MALIBU_MAF: 0
+  response: '7E8056200100000'
+- expected_values:
+    MALIBU_MAF: 2.53
+  response: 7E80562001000FD
+- expected_values:
+    MALIBU_MAF: 15.02
+  response: 7E80562001005DE

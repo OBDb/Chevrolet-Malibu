@@ -1,0 +1,28 @@
+command_id: 7E0.7E8.222344
+test_cases:
+- expected_values:
+    MALIBU_EOP_ABS: 460
+  response: |-
+    7E80462115C80
+    7E80462234473
+- expected_values:
+    MALIBU_EOP_ABS: 332
+  response: |-
+    7E80462203F03
+    7E80462234453
+- expected_values:
+    MALIBU_EOP_ABS: 96
+  response: '7E80462234418'
+- expected_values:
+    MALIBU_EOP_ABS: 308
+  response: |-
+    7E80462234449
+    7E8046223444D
+- expected_values:
+    MALIBU_EOP_ABS: 456
+  response: '7E80462234472'
+- expected_values:
+    MALIBU_EOP_ABS: 320
+  response: |-
+    7E80462331897
+    7E80462234450

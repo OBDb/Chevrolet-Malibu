@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2220E3|fc=1
+test_cases:
+- expected_values:
+    MALIBU_BP_ACT: 0
+  response: 7E8056220E30000
+- expected_values:
+    MALIBU_BP_ACT: 8.02
+  response: 7E8056220E30322
+- expected_values:
+    MALIBU_BP_ACT: 8.93
+  response: 7E8056220E3037D

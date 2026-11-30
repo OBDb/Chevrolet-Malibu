@@ -1,0 +1,13 @@
+command_id: 7E0.7E8.221145
+test_cases:
+- expected_values:
+    MALIBU_HEATED_OXYGEN_SENS: 40
+  response: |-
+    7E803410681
+    7E80462114528
+- expected_values:
+    MALIBU_HEATED_OXYGEN_SENS: 6
+  response: '7E80462114506'
+- expected_values:
+    MALIBU_HEATED_OXYGEN_SENS: 255
+  response: 7E804621145FF

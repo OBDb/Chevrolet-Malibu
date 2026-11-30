@@ -1,0 +1,8 @@
+command_id: 7E2.7EA.221940
+test_cases:
+- expected_values:
+    MALIBU_ATF_T: 24
+  response: 7EA0462194040
+- expected_values:
+    MALIBU_ATF_T: 73
+  response: 7EA0462194071

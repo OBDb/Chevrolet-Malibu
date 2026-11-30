@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.2212D9
+test_cases:
+- expected_values:
+    MALIBU_TOTAL_KNOCK_RETARD: 1.35
+  response: |-
+    7E80462115C5C
+    7E8046212D903
+- expected_values:
+    MALIBU_TOTAL_KNOCK_RETARD: 0
+  response: 7E8046212D900
+- expected_values:
+    MALIBU_TOTAL_KNOCK_RETARD: 0
+  response: |-
+    7E8046212D900
+    7E8046212D900
+- expected_values:
+    MALIBU_TOTAL_KNOCK_RETARD: 4.05
+  response: |-
+    7E8046212D909
+    7E8046212D909
+- expected_values:
+    MALIBU_TOTAL_KNOCK_RETARD: 8.1
+  response: 7E8046212D912

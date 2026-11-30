@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22328A|fc=1
+test_cases:
+- expected_values:
+    MALIBU_BP_DES: 21.76
+  response: 7E80562328A0880
+- expected_values:
+    MALIBU_BP_DES: 22.74
+  response: 7E80562328A08E2
+- expected_values:
+    MALIBU_BP_DES: 84.53
+  response: 7E80562328A2105
+- expected_values:
+    MALIBU_BP_DES: 88.68
+  response: 7E80562328A22A4

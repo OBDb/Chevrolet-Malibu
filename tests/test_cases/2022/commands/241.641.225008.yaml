@@ -4,8 +4,8 @@ test_cases:
     MALIBU_TP_RL: 189.75
   response: 641056250080BDC
 - expected_values:
-    MALIBU_TP_RL: 242
-  response: 641056250080F20
+    MALIBU_TP_RL: 225.5
+  response: '641056250080E18'
 - expected_values:
     MALIBU_TP_RL: 255.75
   response: 641056250080FFC

@@ -68,6 +68,10 @@
   "signals": [
     {"id": "MALIBU_TOTAL_FUEL_CONSUMPTION_RATE", "path": "Fuel", "fmt": { "len": 16, "max": 1310.7, "mul": 200, "div": 10000, "unit": "gramsPerSecond" }, "name": "Total fuel consumption rate"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1124"}, "freq": 0.25,
+  "signals": [
+    {"id": "MALIBU_ECM_BRAKE_PEDAL_POS", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Brake pedal position circuit signal"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1141"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2023 },
   "signals": [
     {"id": "MALIBU_IGN_1_V", "path": "Battery", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "Ignition 1 voltage"}
@@ -320,9 +324,17 @@
   "signals": [
     {"id": "MALIBU_ENG_TQ_7E0", "path": "Engine", "fmt": { "len": 16, "max": 16383, "div": 4, "unit": "newtonMeters" }, "name": "Engine torque"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "207E"}, "freq": 1,
+  "signals": [
+    {"id": "MALIBU_IGN_POWER_MODE", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Ignition power mode"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "20AC"}, "freq": 1,
   "signals": [
     {"id": "MALIBU_FUEL_INJECTION_C1", "path": "Fuel", "fmt": { "len": 16, "max": 65.535, "mul": 10, "div": 10000, "unit": "milliseconds" }, "name": "Fuel injection, cylinder 1"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20D0"}, "freq": 1,
+  "signals": [
+    {"id": "MALIBU_IGN_INPUT_ON_OFF", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Ignition input on/off/start"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "fcm1": true, "cmd": {"22": "20E3"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2023 },
   "signals": [
@@ -335,6 +347,14 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2345"}, "freq": 1, "dbgfilter": { "to": 2012, "years": [2014, 2016, 2020], "from": 2023 },
   "signals": [
     {"id": "MALIBU_EOP", "path": "Engine", "fmt": { "len": 8, "max": 1020, "mul": 400, "div": 100, "unit": "kilopascal" }, "name": "Engine oil pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2434"}, "freq": 0.25,
+  "signals": [
+    {"id": "MALIBU_ECM_AXLE_TQ_DRIVER_REQ", "path": "Engine", "fmt": { "len": 16, "max": 43001, "min": -22534, "add": -22534, "unit": "newtonMeters" }, "name": "Axle torque driver requested"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "247A"}, "freq": 1,
+  "signals": [
+    {"id": "MALIBU_HOOD_SWITCH", "path": "Doors", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Hood switch"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "248E"}, "freq": 15,
   "signals": [
@@ -351,6 +371,14 @@
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2491"}, "freq": 15,
   "signals": [
     {"id": "MALIBU_TP_RL_7E0", "path": "Tires", "fmt": { "len": 8, "max": 255, "unit": "psi" }, "name": "Left rear tire pressure", "suggestedMetric": "rearLeftTirePressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "24AC"}, "freq": 1,
+  "signals": [
+    {"id": "MALIBU_BAT_THERMAL", "path": "Engine", "fmt": { "len": 16, "max": 131070, "mul": 2, "unit": "seconds" }, "name": "Battery thermal conditioning inactive time"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2810"}, "freq": 1,
+  "signals": [
+    {"id": "MALIBU_THROTTLE_POS_CALC_V2", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Throttle position calculated"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "30AD"}, "freq": 5,
   "signals": [
@@ -388,9 +416,21 @@
   "signals": [
     {"id": "MALIBU_EO_LIFE_REMAINING", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Engine oil life remaining"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "905C"}, "freq": 1,
+  "signals": [
+    {"id": "MALIBU_HOOD_POS", "path": "Doors", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Hood position"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F432"}, "freq": 1,
   "signals": [
     {"id": "MALIBU_FUEL_TANK_P", "path": "Fuel", "fmt": { "len": 16, "max": 1.96, "div": 33333.3333333333, "unit": "psi" }, "name": "Fuel tank pressure"}
+  ]},
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "1124"}, "freq": 0.25,
+  "signals": [
+    {"id": "MALIBU_BRAKE_PEDAL_POS", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Brake pedal position circuit signal"}
+  ]},
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "1141"}, "freq": 1,
+  "signals": [
+    {"id": "MALIBU_IGN_V", "path": "Engine", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "Ignition voltage"}
   ]},
 { "hdr": "7E2", "rax": "7EA", "cmd": {"22": "1940"}, "freq": 1, "dbgfilter": { "to": 2014, "years": [2016, 2020], "from": 2023 },
   "signals": [
@@ -400,6 +440,10 @@
   "signals": [
     {"id": "MALIBU_TRANS_ISS", "path": "Transmission", "fmt": { "len": 16, "max": 8191, "min": -8192, "div": 4, "sign": true, "unit": "rpm" }, "name": "Transmission input shaft speed, 2"}
   ]},
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "1942"}, "freq": 0.25,
+  "signals": [
+    {"id": "MALIBU_OUTPUT_SHFT_SPD", "path": "Movement", "fmt": { "len": 8, "max": 63.75, "div": 4, "unit": "rpm" }, "name": "Output shaft speed"}
+  ]},
 { "hdr": "7E2", "rax": "7EA", "fcm1": true, "cmd": {"22": "1991"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2023 },
   "signals": [
     {"id": "MALIBU_TC_SLIP_VSS", "path": "Movement", "fmt": { "len": 16, "max": 4095.875, "min": -4096, "mul": 1250, "div": 10000, "sign": true, "unit": "rpm" }, "name": "Torque converter clutch slip speed"}
@@ -407,6 +451,10 @@
 { "hdr": "7E2", "rax": "7EA", "cmd": {"22": "199A"}, "freq": 0.25, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "MALIBU_CURRENT_GEAR_VAR_2", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Current gear, variant 2"}
+  ]},
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "19A1"}, "freq": 0.25,
+  "signals": [
+    {"id": "MALIBU_GEAR_RAT", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Gear ratio"}
   ]},
 { "hdr": "7E2", "rax": "7EA", "cmd": {"22": "19D4"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2023 },
   "signals": [
@@ -416,6 +464,14 @@
   "signals": [
     {"id": "MALIBU_CURRENT_GEAR", "path": "Transmission", "fmt": { "len": 8, "max": 252, "min": -3, "add": -3, "unit": "scalar" }, "name": "Current gear"}
   ]},
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "242C"}, "freq": 0.25,
+  "signals": [
+    {"id": "MALIBU_BRAKE_TQ", "path": "Control", "fmt": { "len": 16, "max": 8191, "min": -8192, "div": 4, "sign": true, "unit": "newtonMeters" }, "name": "Brake torque"}
+  ]},
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "2434"}, "freq": 0.25,
+  "signals": [
+    {"id": "MALIBU_AXLE_TQ_DRIVER_REQ", "path": "Engine", "fmt": { "len": 16, "max": 43001, "min": -22534, "add": -22534, "unit": "newtonMeters" }, "name": "Axle torque driver requested"}
+  ]},
 { "hdr": "7E2", "rax": "7EA", "cmd": {"22": "280D"}, "freq": 5, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "MALIBU_ATF_T_VAR_6", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature, variant 6", "suggestedMetric": "transmissionFluidTemperature"}
@@ -423,6 +479,10 @@
 { "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "2851"}, "freq": 1,
   "signals": [
     {"id": "MALIBU_CLU_SLIP_C1_RING", "path": "Transmission", "fmt": { "len": 16, "max": 8191, "min": -8192, "div": 4, "sign": true, "unit": "rpm" }, "name": "Clutch slip, AT C1, ring"}
+  ]},
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "2862"}, "freq": 1,
+  "signals": [
+    {"id": "MALIBU_TRANS_P", "path": "Transmission", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "scalar" }, "name": "Transmission pressure"}
   ]},
 { "hdr": "7E2", "rax": "7EA", "fcm1": true, "cmd": {"22": "295A"}, "freq": 5, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2023 },
   "signals": [

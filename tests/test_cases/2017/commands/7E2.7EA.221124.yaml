@@ -1,0 +1,8 @@
+command_id: 7E2.7EA.221124
+test_cases:
+- expected_values:
+    MALIBU_BRAKE_PEDAL_POS: 0
+  response: 7EA0462112400
+- expected_values:
+    MALIBU_BRAKE_PEDAL_POS: 8
+  response: 7EA0462112408

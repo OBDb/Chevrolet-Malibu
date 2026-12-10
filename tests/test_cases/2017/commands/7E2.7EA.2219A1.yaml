@@ -1,0 +1,20 @@
+command_id: 7E2.7EA.2219A1
+test_cases:
+- expected_values:
+    MALIBU_GEAR_RAT: 92
+  response: 7EA046219A15C
+- expected_values:
+    MALIBU_GEAR_RAT: 121
+  response: 7EA046219A179
+- expected_values:
+    MALIBU_GEAR_RAT: 189
+  response: 7EA046219A1BD
+- expected_values:
+    MALIBU_GEAR_RAT: 190
+  response: 7EA046219A1BE
+- expected_values:
+    MALIBU_GEAR_RAT: 195
+  response: 7EA046219A1C3
+- expected_values:
+    MALIBU_GEAR_RAT: 255
+  response: 7EA046219A1FF

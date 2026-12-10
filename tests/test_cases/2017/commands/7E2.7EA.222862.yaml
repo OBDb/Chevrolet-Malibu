@@ -1,0 +1,29 @@
+command_id: 7E2.7EA.222862
+test_cases:
+- expected_values:
+    MALIBU_TRANS_P: 4836
+  response: 7EA0562286212E4
+- expected_values:
+    MALIBU_TRANS_P: 5211
+  response: 7EA05622862145B
+- expected_values:
+    MALIBU_TRANS_P: 6181
+  response: 7EA056228621825
+- expected_values:
+    MALIBU_TRANS_P: 6950
+  response: 7EA056228621B26
+- expected_values:
+    MALIBU_TRANS_P: 7543
+  response: 7EA056228621D77
+- expected_values:
+    MALIBU_TRANS_P: 8085
+  response: 7EA056228621F95
+- expected_values:
+    MALIBU_TRANS_P: 8939
+  response: 7EA0562286222EB
+- expected_values:
+    MALIBU_TRANS_P: 8974
+  response: 7EA05622862230E
+- expected_values:
+    MALIBU_TRANS_P: 10321
+  response: 7EA056228622851

@@ -1,0 +1,5 @@
+command_id: 7E2.7EA.22242C
+test_cases:
+- expected_values:
+    MALIBU_BRAKE_TQ: 0
+  response: 7EA0562242C0000

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.222810
+test_cases:
+- expected_values:
+    MALIBU_THROTTLE_POS_CALC_V2: 0
+  response: '7E80462281000'
+- expected_values:
+    MALIBU_THROTTLE_POS_CALC_V2: 7.84314
+  response: '7E80462281014'
+- expected_values:
+    MALIBU_THROTTLE_POS_CALC_V2: 19.21569
+  response: '7E80462281031'
+- expected_values:
+    MALIBU_THROTTLE_POS_CALC_V2: 24.31373
+  response: 7E8046228103E

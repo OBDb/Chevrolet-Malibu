@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22905C
+test_cases:
+- expected_values:
+    MALIBU_HOOD_POS: 0
+  response: 7E80462905C00

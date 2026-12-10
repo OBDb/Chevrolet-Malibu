@@ -1,0 +1,29 @@
+command_id: 7E2.7EA.221942
+test_cases:
+- expected_values:
+    MALIBU_OUTPUT_SHFT_SPD: 0
+  response: 7EA056219420000
+- expected_values:
+    MALIBU_OUTPUT_SHFT_SPD: 1.75
+  response: 7EA056219420758
+- expected_values:
+    MALIBU_OUTPUT_SHFT_SPD: 3.25
+  response: 7EA056219420D60
+- expected_values:
+    MALIBU_OUTPUT_SHFT_SPD: 5.5
+  response: 7EA05621942163E
+- expected_values:
+    MALIBU_OUTPUT_SHFT_SPD: 7
+  response: 7EA056219421C41
+- expected_values:
+    MALIBU_OUTPUT_SHFT_SPD: 7
+  response: 7EA056219421C5D
+- expected_values:
+    MALIBU_OUTPUT_SHFT_SPD: 8
+  response: 7EA0562194220E2
+- expected_values:
+    MALIBU_OUTPUT_SHFT_SPD: 9.5
+  response: 7EA0562194226FF
+- expected_values:
+    MALIBU_OUTPUT_SHFT_SPD: 10
+  response: 7EA05621942280C

@@ -19,6 +19,9 @@ test_cases:
     MALIBU_ECM_AXLE_TQ_DRIVER_REQ: 305
   response: '7E8056224345937'
 - expected_values:
+    MALIBU_ECM_AXLE_TQ_DRIVER_REQ: 399
+  response: '7E8056224345995'
+- expected_values:
     MALIBU_ECM_AXLE_TQ_DRIVER_REQ: 562
   response: 7E8056224345A38
 - expected_values:

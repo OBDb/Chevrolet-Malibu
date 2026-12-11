@@ -1,6 +1,9 @@
 command_id: 7E2.7EA.221141
 test_cases:
 - expected_values:
+    MALIBU_IGN_V: 0.2
+  response: 7EA0462114102
+- expected_values:
     MALIBU_IGN_V: 13.7
   response: 7EA0462114189
 - expected_values:

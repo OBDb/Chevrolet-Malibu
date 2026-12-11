@@ -1,6 +1,9 @@
 command_id: 7E2.7EA.222862
 test_cases:
 - expected_values:
+    MALIBU_TRANS_P: 4542
+  response: 7EA0562286211BE
+- expected_values:
     MALIBU_TRANS_P: 4836
   response: 7EA0562286212E4
 - expected_values:

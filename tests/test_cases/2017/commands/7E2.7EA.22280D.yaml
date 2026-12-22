@@ -27,3 +27,6 @@ test_cases:
 - expected_values:
     MALIBU_ATF_T_VAR_6: 38
   response: 7EA0462280D4E
+- expected_values:
+    MALIBU_ATF_T_VAR_6: 57
+  response: 7EA0462280D61

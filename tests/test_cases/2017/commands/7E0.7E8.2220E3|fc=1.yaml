@@ -4,8 +4,8 @@ test_cases:
     MALIBU_BP_ACT: 0
   response: 7E8056220E30000
 - expected_values:
-    MALIBU_BP_ACT: 9.93
-  response: 7E8056220E303E1
+    MALIBU_BP_ACT: 2.31
+  response: 7E8056220E300E7
 - expected_values:
     MALIBU_BP_ACT: 28.34
   response: 7E8056220E30B12

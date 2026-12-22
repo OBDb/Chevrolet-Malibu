@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     MALIBU_TP_FR: 220
   response: 641056250060DC0
+- expected_values:
+    MALIBU_TP_FR: 250.25
+  response: 641056250060FA4

@@ -4,5 +4,5 @@ test_cases:
     MALIBU_ATF_T_VAR_1: 19
   response: 7E8046219403B
 - expected_values:
-    MALIBU_ATF_T_VAR_1: 36
-  response: 7E8046219404C
+    MALIBU_ATF_T_VAR_1: 54
+  response: 7E8046219405E

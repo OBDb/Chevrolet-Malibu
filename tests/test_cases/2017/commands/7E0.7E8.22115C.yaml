@@ -7,6 +7,9 @@ test_cases:
     MALIBU_EOP_2: 27
   response: 7E80462115C51
 - expected_values:
+    MALIBU_EOP_2: 28.2
+  response: 7E80462115C53
+- expected_values:
     MALIBU_EOP_2: 29.4
   response: 7E80462115C55
 - expected_values:

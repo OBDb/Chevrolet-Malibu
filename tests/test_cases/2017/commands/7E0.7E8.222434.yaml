@@ -7,26 +7,8 @@ test_cases:
     MALIBU_ECM_AXLE_TQ_DRIVER_REQ: -35
   response: 7E80562243457E3
 - expected_values:
-    MALIBU_ECM_AXLE_TQ_DRIVER_REQ: 86
-  response: 7E805622434585C
-- expected_values:
     MALIBU_ECM_AXLE_TQ_DRIVER_REQ: 250
   response: '7E8056224345900'
-- expected_values:
-    MALIBU_ECM_AXLE_TQ_DRIVER_REQ: 283
-  response: '7E8056224345921'
-- expected_values:
-    MALIBU_ECM_AXLE_TQ_DRIVER_REQ: 305
-  response: '7E8056224345937'
-- expected_values:
-    MALIBU_ECM_AXLE_TQ_DRIVER_REQ: 399
-  response: '7E8056224345995'
-- expected_values:
-    MALIBU_ECM_AXLE_TQ_DRIVER_REQ: 562
-  response: 7E8056224345A38
-- expected_values:
-    MALIBU_ECM_AXLE_TQ_DRIVER_REQ: 658
-  response: 7E8056224345A98
 - expected_values:
     MALIBU_ECM_AXLE_TQ_DRIVER_REQ: 1819
   response: 7E8056224345F21

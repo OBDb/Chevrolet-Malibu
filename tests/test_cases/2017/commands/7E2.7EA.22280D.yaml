@@ -4,29 +4,5 @@ test_cases:
     MALIBU_ATF_T_VAR_6: 21
   response: 7EA0462280D3D
 - expected_values:
-    MALIBU_ATF_T_VAR_6: 23
-  response: 7EA0462280D3F
-- expected_values:
-    MALIBU_ATF_T_VAR_6: 25
-  response: 7EA0462280D41
-- expected_values:
-    MALIBU_ATF_T_VAR_6: 27
-  response: 7EA0462280D43
-- expected_values:
-    MALIBU_ATF_T_VAR_6: 32
-  response: 7EA0462280D48
-- expected_values:
-    MALIBU_ATF_T_VAR_6: 34
-  response: 7EA0462280D4A
-- expected_values:
-    MALIBU_ATF_T_VAR_6: 35
-  response: 7EA0462280D4B
-- expected_values:
-    MALIBU_ATF_T_VAR_6: 37
-  response: 7EA0462280D4D
-- expected_values:
-    MALIBU_ATF_T_VAR_6: 38
-  response: 7EA0462280D4E
-- expected_values:
     MALIBU_ATF_T_VAR_6: 57
   response: 7EA0462280D61

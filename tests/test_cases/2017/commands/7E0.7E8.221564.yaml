@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.221564
 test_cases:
 - expected_values:
+    MALIBU_AC_HIGH_SIDE_P: 42.42
+  response: '7E80462156415'
+- expected_values:
     MALIBU_AC_HIGH_SIDE_P: 54.54
   response: 7E8046215641B
 - expected_values:

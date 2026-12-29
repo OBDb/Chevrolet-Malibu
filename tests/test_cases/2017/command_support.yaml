@@ -11,6 +11,7 @@ supported_commands_by_ecu:
   - 241.641.225008:MALIBU_TP_RL
   "7DF":
   - 7DF.0105
+  - 7DF.0106
   - 7DF.0111
   - 7DF.0143
   - 7DF.0144
